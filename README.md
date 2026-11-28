@@ -17,6 +17,7 @@ The solver models the joint earthquake continuous-time Markov chain (CTMC) over 
 
 ---
 
+
 ## Environment & Requirements
 
 * **Python:** `3.10+` (tested on Python `3.11` / `3.12`)
@@ -25,6 +26,10 @@ The solver models the joint earthquake continuous-time Markov chain (CTMC) over 
   * `scipy >= 1.11.0`
   * `matplotlib >= 3.8.0` (for circuit diagram generation)
   * `qiskit >= 1.0.0` *(optional — only required if running the Qiskit circuit drawer)*
+
+## Use of AI
+
+The code were drafted by Claude (Anthropic) and gemini with the guidance of the authors
 
 ### Installation
 
@@ -38,3 +43,4 @@ source venv/bin/activate        # On Windows: venv\Scripts\activate
 
 # Install required packages
 pip install -r requirements.txt
+
